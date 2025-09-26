@@ -1,0 +1,33 @@
+a {
+	text-decoration: none;
+}
+ul {list-style: none;   
+}
+header a {
+	color: black;
+}
+header nav a {
+	color: #707070;
+	font-size: 20px;
+}
+main-photo. img {
+	max-width:1640px ;
+	width:100% ;
+	height: 614px;
+}
+footer {background-color: #2E2E2E}
+footer a {
+	color: black;
+}
+footer nav a{
+	color: #FFFFFF;
+	font-size:20px; 
+}
+footer p {
+	color: #FFFFFF;
+	font-size: 13px;
+}
+footer img {
+	width:43.95px;
+	height:43.95px;
+}
